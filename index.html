@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <meta name="robots" content="noindex,nofollow">
-<title>AI Cashflow Vault — From AI Money Maniac</title>
+<title>The AI Cashflow Live Workshop — Hosted by AI Money Maniac</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -12,10 +12,10 @@
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
   --bg:#06070d;
-  --bg-2:#0b0d18;
   --accent:#7c5cff;
   --accent-2:#3ec5ff;
   --accent-3:#00ffae;
+  --warn:#ffae00;
   --text:#e8eaf2;
   --muted:#8b8fb8;
   --card:rgba(255,255,255,.04);
@@ -28,8 +28,7 @@ body{
     radial-gradient(ellipse 60% 50% at 80% 20%, rgba(62,197,255,.18), transparent 60%),
     radial-gradient(ellipse 70% 40% at 50% 100%, rgba(0,255,174,.10), transparent 60%),
     var(--bg);
-  min-height:100vh;
-  position:relative;
+  min-height:100vh;position:relative;
 }
 body::before{
   content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
@@ -40,59 +39,63 @@ body::before{
   mask-image:radial-gradient(ellipse at center,black 30%,transparent 80%);
 }
 .wrap{max-width:1180px;margin:0 auto;padding:32px 28px 80px;position:relative;z-index:1;}
-nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:80px;}
+nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:60px;}
 .logo{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--text);display:flex;align-items:center;gap:10px;}
 .logo-dot{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));box-shadow:0 0 16px var(--accent-2);}
-.nav-pill{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--accent-3);padding:6px 14px;border:1px solid rgba(0,255,174,.3);border-radius:20px;background:rgba(0,255,174,.05);}
+.live-pill{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#ff4d6d;padding:6px 14px;border:1px solid rgba(255,77,109,.4);border-radius:20px;background:rgba(255,77,109,.08);display:flex;align-items:center;gap:8px;}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#ff4d6d;box-shadow:0 0 12px #ff4d6d;animation:pulse 1.5s infinite;}
+@keyframes pulse{50%{opacity:.3}}
 
 /* HERO */
-.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:start;margin-bottom:120px;}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:24px;background:rgba(124,92,255,.12);border:1px solid rgba(124,92,255,.3);color:#c4b5fd;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;margin-bottom:28px;}
-.eyebrow-dot{width:6px;height:6px;border-radius:50%;background:var(--accent-3);box-shadow:0 0 12px var(--accent-3);animation:pulse 2s infinite;}
-@keyframes pulse{50%{opacity:.4}}
-h1{font-size:60px;line-height:1.05;font-weight:700;letter-spacing:-.03em;margin-bottom:24px;background:linear-gradient(180deg,#fff 0%,#a8acd0 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:start;margin-bottom:100px;}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:24px;background:rgba(255,174,0,.12);border:1px solid rgba(255,174,0,.35);color:#ffce5c;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;margin-bottom:24px;}
+.eyebrow-dot{width:6px;height:6px;border-radius:50%;background:var(--warn);box-shadow:0 0 12px var(--warn);}
+h1{font-size:56px;line-height:1.05;font-weight:700;letter-spacing:-.03em;margin-bottom:24px;background:linear-gradient(180deg,#fff 0%,#a8acd0 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
 h1 .grad{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 50%,var(--accent-3) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
-.sub{font-size:19px;line-height:1.55;color:var(--muted);margin-bottom:36px;max-width:560px;}
-.creator-card{display:flex;align-items:center;gap:14px;padding:14px 18px;background:var(--card);border:1px solid var(--border);border-radius:14px;width:fit-content;margin-bottom:36px;backdrop-filter:blur(16px);}
-.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;}
-.creator-info{font-size:13px;}
-.creator-info b{color:#fff;display:block;font-size:14px;}
-.creator-info span{color:var(--muted);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.05em;}
+.sub{font-size:19px;line-height:1.55;color:var(--muted);margin-bottom:32px;max-width:580px;}
 
-/* CTA panel */
-.cta-card{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--border);border-radius:20px;padding:32px;backdrop-filter:blur(24px);position:sticky;top:32px;box-shadow:0 24px 80px -24px rgba(124,92,255,.4);}
-.price-row{display:flex;align-items:baseline;gap:12px;margin-bottom:6px;}
-.price{font-size:48px;font-weight:700;letter-spacing:-.02em;background:linear-gradient(135deg,#fff,var(--accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
-.price-old{font-size:18px;color:var(--muted);text-decoration:line-through;}
-.price-tag{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--accent-3);letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin-bottom:24px;}
-.cta-includes{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px;}
-.cta-list{list-style:none;margin-bottom:28px;}
-.cta-list li{display:flex;gap:10px;padding:8px 0;font-size:14px;color:#d0d3eb;border-bottom:1px dashed rgba(255,255,255,.06);}
-.cta-list li:last-child{border-bottom:none;}
-.check{color:var(--accent-3);font-weight:700;flex-shrink:0;font-family:'JetBrains Mono',monospace;}
-.btn{display:block;width:100%;padding:18px;background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);border:none;border-radius:12px;color:#fff;font-size:15px;font-weight:700;letter-spacing:.02em;cursor:pointer;font-family:'Space Grotesk',sans-serif;text-decoration:none;text-align:center;box-shadow:0 10px 32px -8px rgba(124,92,255,.6);transition:transform .15s;}
+.event-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:32px;}
+.event-chip{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--card);border:1px solid var(--border);border-radius:12px;font-size:13px;font-family:'JetBrains Mono',monospace;color:#d0d3eb;letter-spacing:.04em;backdrop-filter:blur(16px);}
+.event-chip-icon{color:var(--accent-3);font-weight:700;}
+
+.host{display:flex;align-items:center;gap:14px;padding:16px 20px;background:var(--card);border:1px solid var(--border);border-radius:14px;width:fit-content;backdrop-filter:blur(16px);}
+.avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;}
+.host-info{font-size:13px;}
+.host-info b{color:#fff;display:block;font-size:14px;}
+.host-info span{color:var(--muted);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.05em;}
+
+/* Registration card */
+.reg-card{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--border);border-radius:20px;padding:32px;backdrop-filter:blur(24px);position:sticky;top:32px;box-shadow:0 24px 80px -24px rgba(124,92,255,.4);}
+.free-pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;background:rgba(0,255,174,.12);border:1px solid rgba(0,255,174,.35);color:var(--accent-3);border-radius:20px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;margin-bottom:16px;}
+.reg-card h3{font-size:24px;font-weight:700;margin-bottom:8px;color:#fff;letter-spacing:-.01em;}
+.reg-date{color:var(--accent-2);font-family:'JetBrains Mono',monospace;font-size:13px;margin-bottom:24px;letter-spacing:.04em;}
+.input{display:block;width:100%;padding:14px 16px;background:rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.1);border-radius:10px;color:#fff;font-size:14px;margin-bottom:12px;font-family:inherit;}
+.input::placeholder{color:#6b6f95;}
+.btn{display:block;width:100%;padding:18px;background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);border:none;border-radius:12px;color:#fff;font-size:15px;font-weight:700;letter-spacing:.02em;cursor:pointer;font-family:'Space Grotesk',sans-serif;text-decoration:none;text-align:center;box-shadow:0 10px 32px -8px rgba(124,92,255,.6);transition:transform .15s;margin-top:6px;}
 .btn:hover{transform:translateY(-1px);}
-.guarantee{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);text-align:center;margin-top:14px;letter-spacing:.05em;}
+.seats{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--warn);text-align:center;margin-top:16px;letter-spacing:.08em;font-weight:600;}
+.guarantee{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);text-align:center;margin-top:10px;letter-spacing:.05em;}
 
 /* SECTIONS */
 .section{margin-bottom:120px;}
 .section-eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-2);font-weight:600;margin-bottom:16px;text-align:center;}
-.section-title{font-size:42px;font-weight:700;letter-spacing:-.02em;text-align:center;margin-bottom:60px;max-width:720px;margin-left:auto;margin-right:auto;line-height:1.15;}
+.section-title{font-size:42px;font-weight:700;letter-spacing:-.02em;text-align:center;margin-bottom:60px;max-width:780px;margin-left:auto;margin-right:auto;line-height:1.15;}
 .section-title .grad{background:linear-gradient(135deg,var(--accent),var(--accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
 
-/* What's inside grid */
-.modules{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
-.module{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px;backdrop-filter:blur(20px);position:relative;overflow:hidden;}
-.module::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,transparent 60%,rgba(124,92,255,.08));pointer-events:none;}
-.module-num{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--accent-3);letter-spacing:.18em;margin-bottom:14px;font-weight:600;}
-.module h3{font-size:19px;font-weight:600;margin-bottom:10px;letter-spacing:-.01em;}
-.module p{font-size:14px;color:var(--muted);line-height:1.55;}
+/* Learn grid */
+.learn{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.learn-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px;backdrop-filter:blur(20px);position:relative;overflow:hidden;}
+.learn-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,transparent 60%,rgba(124,92,255,.08));pointer-events:none;}
+.learn-num{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--accent-3);letter-spacing:.18em;margin-bottom:14px;font-weight:600;}
+.learn-card h3{font-size:18px;font-weight:600;margin-bottom:10px;letter-spacing:-.01em;line-height:1.3;}
+.learn-card p{font-size:14px;color:var(--muted);line-height:1.55;}
 
-/* Stats strip */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:40px;background:linear-gradient(135deg,rgba(124,92,255,.08),rgba(62,197,255,.05));border:1px solid var(--border);border-radius:20px;}
-.stat{text-align:center;}
-.stat-num{font-size:42px;font-weight:700;background:linear-gradient(135deg,var(--accent-3),var(--accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.02em;line-height:1;margin-bottom:8px;}
-.stat-label{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);letter-spacing:.15em;text-transform:uppercase;}
+/* Agenda timeline */
+.agenda{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:14px;}
+.agenda-row{display:grid;grid-template-columns:130px 1fr;gap:24px;align-items:center;padding:20px 24px;background:var(--card);border:1px solid var(--border);border-radius:14px;backdrop-filter:blur(16px);}
+.agenda-time{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--accent-2);letter-spacing:.08em;font-weight:600;}
+.agenda-body h4{font-size:17px;font-weight:600;margin-bottom:4px;}
+.agenda-body p{font-size:14px;color:var(--muted);}
 
 /* For who */
 .audience{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:900px;margin:0 auto;}
@@ -111,12 +114,12 @@ footer{text-align:center;padding-top:48px;font-family:'JetBrains Mono',monospace
 
 @media(max-width:900px){
   .hero{grid-template-columns:1fr;gap:48px;}
-  h1{font-size:42px;}
-  .modules{grid-template-columns:1fr;}
+  h1{font-size:38px;}
+  .learn{grid-template-columns:1fr;}
   .audience{grid-template-columns:1fr;}
-  .stats{grid-template-columns:repeat(2,1fr);}
-  .section-title,.final h2{font-size:30px;}
-  .cta-card{position:relative;top:0;}
+  .agenda-row{grid-template-columns:1fr;gap:8px;}
+  .section-title,.final h2{font-size:28px;}
+  .reg-card{position:relative;top:0;}
 }
 </style>
 </head>
@@ -125,117 +128,121 @@ footer{text-align:center;padding-top:48px;font-family:'JetBrains Mono',monospace
 
 <nav>
   <div class="logo"><span class="logo-dot"></span>AI MONEY MANIAC</div>
-  <div class="nav-pill">● Live · 2026 Cohort</div>
+  <div class="live-pill"><span class="live-dot"></span>Live Workshop · 2026</div>
 </nav>
 
 <!-- HERO -->
 <section class="hero">
   <div>
-    <div class="eyebrow"><span class="eyebrow-dot"></span>The AI Cashflow Vault</div>
-    <h1>Skip the theory.<br>Ship your first <span class="grad">AI income stream</span> in 14 days.</h1>
-    <p class="sub">A done-for-you implementation kit built for the AI Money Maniac audience. Pre-built Claude Code agents, client outreach SOPs, and proposal templates — so you stop "learning AI" and start cashing checks.</p>
-    <div class="creator-card">
+    <div class="eyebrow"><span class="eyebrow-dot"></span>Free Live Workshop · 90 Minutes</div>
+    <h1>The <span class="grad">AI Cashflow</span><br>Live Workshop</h1>
+    <p class="sub">A 90-minute live build session showing the exact Claude Code stack I use to ship paid AI income streams in 14 days. No replays. No fluff. Live Q&amp;A at the end.</p>
+
+    <div class="event-row">
+      <div class="event-chip"><span class="event-chip-icon">●</span>Wed, Jun 12 · 7pm GMT</div>
+      <div class="event-chip"><span class="event-chip-icon">●</span>90 minutes + live Q&amp;A</div>
+      <div class="event-chip"><span class="event-chip-icon">●</span>Zoom · 500 seat cap</div>
+    </div>
+
+    <div class="host">
       <div class="avatar">🤑</div>
-      <div class="creator-info">
-        <b>From AI Money Maniac</b>
-        <span>17,100 subscribers · Claude Code · Automation</span>
+      <div class="host-info">
+        <b>Hosted by David — AI Money Maniac</b>
+        <span>17,100 subscribers · Claude Code · Faceless AI agents</span>
       </div>
     </div>
   </div>
 
-  <div class="cta-card">
-    <div class="price-tag">Founding Member Price</div>
-    <div class="price-row">
-      <span class="price">$297</span>
-      <span class="price-old">$497</span>
-    </div>
-    <div class="cta-includes">Instant Access · 12 Modules</div>
-    <ul class="cta-list">
-      <li><span class="check">[+]</span>50+ Claude Code prompt vault</li>
-      <li><span class="check">[+]</span>3 client-acquisition SOPs</li>
-      <li><span class="check">[+]</span>Proposal & pricing templates</li>
-      <li><span class="check">[+]</span>n8n / Make automation blueprints</li>
-      <li><span class="check">[+]</span>14-day launch calendar</li>
-      <li><span class="check">[+]</span>Private community access</li>
-    </ul>
-    <a class="btn" href="#claim">Claim Founding Access →</a>
-    <p class="guarantee">// 30-day money-back guarantee</p>
+  <div class="reg-card">
+    <div class="free-pill"><span style="font-family:'JetBrains Mono',monospace;">[ FREE ]</span> Reserve Your Seat</div>
+    <h3>Live workshop access</h3>
+    <p class="reg-date">Wed · Jun 12 · 7:00pm GMT</p>
+    <input class="input" type="text" placeholder="First name" />
+    <input class="input" type="email" placeholder="Your best email" />
+    <input class="input" type="text" placeholder="Where are you in your AI journey?" />
+    <a class="btn" href="#">Reserve My Seat →</a>
+    <p class="seats">⚡ Only 500 live seats — usually fills in 48 hrs</p>
+    <p class="guarantee">// No replay sent. Show up live or miss it.</p>
   </div>
 </section>
 
-<!-- WHAT'S INSIDE -->
+<!-- WHAT YOU'LL BUILD -->
 <section class="section">
-  <div class="section-eyebrow">[ 01 // What's Inside ]</div>
-  <h2 class="section-title">Six plug-and-play <span class="grad">cashflow systems</span> — not another course you'll never finish.</h2>
+  <div class="section-eyebrow">[ 01 // What You'll Build Live ]</div>
+  <h2 class="section-title">Three <span class="grad">production-ready systems</span> — built on the live call, screen-shared, end to end.</h2>
 
-  <div class="modules">
-    <div class="module">
-      <div class="module-num">// 01</div>
-      <h3>Claude Code Prompt Vault</h3>
-      <p>50+ battle-tested prompts to build agents, automations, and client deliverables in minutes. Each prompt pre-wired to a billable outcome.</p>
+  <div class="learn">
+    <div class="learn-card">
+      <div class="learn-num">// 01</div>
+      <h3>A Claude Code agent that runs client research at $300/hour</h3>
+      <p>Live build: market research, lead scoring, and personalised outreach — packaged as a billable deliverable you can pitch on Day 15.</p>
     </div>
-    <div class="module">
-      <div class="module-num">// 02</div>
-      <h3>Faceless AI Agency Stack</h3>
-      <p>The exact service-business kit — outreach scripts, niche selector, proposal template, and pricing calculator. Designed to land 3 clients in 30 days.</p>
+    <div class="learn-card">
+      <div class="learn-num">// 02</div>
+      <h3>An n8n workflow that books discovery calls in your sleep</h3>
+      <p>The exact automation that captures inbound leads, qualifies them, and books straight into your calendar — built from scratch in 20 minutes.</p>
     </div>
-    <div class="module">
-      <div class="module-num">// 03</div>
-      <h3>n8n & Make Blueprints</h3>
-      <p>10 ready-to-import automation workflows: AI lead-gen, content repurposing, inbox triage, CRM enrichment, and outbound personalization at scale.</p>
-    </div>
-    <div class="module">
-      <div class="module-num">// 04</div>
-      <h3>Cold Outbound SOP</h3>
-      <p>The 90-day playbook for landing your first AI client without a portfolio. Email scripts, LinkedIn DM frames, and the exact discovery-call structure.</p>
-    </div>
-    <div class="module">
-      <div class="module-num">// 05</div>
-      <h3>Offer Architecture Lab</h3>
-      <p>How to package AI services so clients pay $2K–$10K upfront. Pricing psychology, scope-locking, and the "irresistible bundle" framework.</p>
-    </div>
-    <div class="module">
-      <div class="module-num">// 06</div>
-      <h3>14-Day Launch Calendar</h3>
-      <p>A day-by-day execution plan — what to build, who to message, what to ship. Designed for working people, not full-time creators.</p>
+    <div class="learn-card">
+      <div class="learn-num">// 03</div>
+      <h3>The $2K offer template I use to close clients without a portfolio</h3>
+      <p>Pricing, scope, the exact proposal language, and the 3-message close sequence. You leave the workshop with the doc in your drive.</p>
     </div>
   </div>
 </section>
 
-<!-- STATS -->
+<!-- AGENDA -->
 <section class="section">
-  <div class="stats">
-    <div class="stat"><div class="stat-num">14</div><div class="stat-label">Days to Launch</div></div>
-    <div class="stat"><div class="stat-num">50+</div><div class="stat-label">Done-For-You Prompts</div></div>
-    <div class="stat"><div class="stat-num">10</div><div class="stat-label">Automation Blueprints</div></div>
-    <div class="stat"><div class="stat-num">$2K+</div><div class="stat-label">First-Client Target</div></div>
+  <div class="section-eyebrow">[ 02 // Live Agenda ]</div>
+  <h2 class="section-title">90 minutes. No slides for the sake of slides. <span class="grad">Live builds.</span></h2>
+
+  <div class="agenda">
+    <div class="agenda-row">
+      <div class="agenda-time">00:00 — 10:00</div>
+      <div class="agenda-body"><h4>The 2026 AI Cashflow Map</h4><p>Where the money actually is — and which "AI side hustles" are dead. Five-minute scan of the live opportunity board.</p></div>
+    </div>
+    <div class="agenda-row">
+      <div class="agenda-time">10:00 — 35:00</div>
+      <div class="agenda-body"><h4>BUILD 01 · The $300/hour research agent</h4><p>Screen-share from a blank Claude Code project to a deployed agent. You can follow along live.</p></div>
+    </div>
+    <div class="agenda-row">
+      <div class="agenda-time">35:00 — 55:00</div>
+      <div class="agenda-body"><h4>BUILD 02 · The inbound automation stack</h4><p>n8n + Make + Notion glue. The exact node-by-node workflow that books calls while you sleep.</p></div>
+    </div>
+    <div class="agenda-row">
+      <div class="agenda-time">55:00 — 70:00</div>
+      <div class="agenda-body"><h4>The $2K offer architecture</h4><p>Scope-locking. Pricing. The proposal template. The 3-message close.</p></div>
+    </div>
+    <div class="agenda-row">
+      <div class="agenda-time">70:00 — 90:00</div>
+      <div class="agenda-body"><h4>Live Q&amp;A + the 30-day path</h4><p>Stay until the end — I'll show you what to do tomorrow morning to convert this into a paying client by week three.</p></div>
+    </div>
   </div>
 </section>
 
 <!-- WHO IT'S FOR -->
 <section class="section">
-  <div class="section-eyebrow">[ 02 // Who This Is For ]</div>
-  <h2 class="section-title">If you've watched the videos — this is the <span class="grad">implementation kit</span>.</h2>
+  <div class="section-eyebrow">[ 03 // Who This Is For ]</div>
+  <h2 class="section-title">If you've watched the videos — this is where you <span class="grad">actually ship</span>.</h2>
 
   <div class="audience">
-    <div class="aud"><span class="aud-icon">&gt;_</span><span class="aud-text">You've consumed enough AI tutorials to know what's possible. Now you need a build path.</span></div>
-    <div class="aud"><span class="aud-icon">&gt;_</span><span class="aud-text">You want a service business or productized AI offer — without rebuilding the wheel from scratch.</span></div>
-    <div class="aud"><span class="aud-icon">&gt;_</span><span class="aud-text">You have a day job and 10 hours/week to ship. You need templates, not theory.</span></div>
-    <div class="aud"><span class="aud-icon">&gt;_</span><span class="aud-text">You're tired of "$10K/month with AI" hype and want the actual SOPs underneath it.</span></div>
+    <div class="aud"><span class="aud-icon">&gt;_</span><span class="aud-text">You know what Claude Code can do. You haven't built anything billable with it yet.</span></div>
+    <div class="aud"><span class="aud-icon">&gt;_</span><span class="aud-text">You want to land your first AI client before the end of the quarter.</span></div>
+    <div class="aud"><span class="aud-icon">&gt;_</span><span class="aud-text">You'd rather watch a live build than another polished course module.</span></div>
+    <div class="aud"><span class="aud-icon">&gt;_</span><span class="aud-text">You can show up live for 90 minutes — no replay sent, no FOMO recovery.</span></div>
   </div>
 </section>
 
 <!-- FINAL CTA -->
-<section class="section" id="claim">
+<section class="section" id="reserve">
   <div class="final">
-    <h2>Stop learning. Start <span style="background:linear-gradient(135deg,var(--accent-3),var(--accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;">shipping.</span></h2>
-    <p>Founding-member access closes when the cohort fills. After that, the price moves to $497 and the bonus community access is removed.</p>
-    <a class="btn" href="#">Claim Your $297 Spot →</a>
-    <p class="guarantee" style="margin-top:18px;">// 30-day money-back guarantee · Instant access</p>
+    <h2>Free. Live. <span style="background:linear-gradient(135deg,var(--accent-3),var(--accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Once.</span></h2>
+    <p>500 seats. No replay. The session is built around the live build — there's no point watching it back. If you want to be in the room, claim a seat now.</p>
+    <a class="btn" href="#">Claim My Live Seat →</a>
+    <p class="guarantee" style="margin-top:18px;">// Wed Jun 12 · 7pm GMT · Zoom link sent on confirmation</p>
   </div>
 </section>
 
-<footer>// AI MONEY MANIAC · CASHFLOW VAULT · 2026</footer>
+<footer>// AI MONEY MANIAC · LIVE WORKSHOP · 2026</footer>
 
 </div>
 </body>
